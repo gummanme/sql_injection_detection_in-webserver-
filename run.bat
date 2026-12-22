@@ -2,7 +2,7 @@
 REM Quick Start Script for Login Security Classifier
 REM Navigate to the project directory
 
-cd /d d:\csvmy
+cd /d "%~dp0"
 
 echo.
 echo ========================================
